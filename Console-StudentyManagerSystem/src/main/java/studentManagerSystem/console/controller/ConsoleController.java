@@ -21,6 +21,7 @@ public class ConsoleController {
         }catch(Exception e)
         {
             System.out.println("Erro:" + e.getMessage());
+            e.getStackTrace();
         }
     }
     
